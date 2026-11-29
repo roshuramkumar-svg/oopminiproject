@@ -1,0 +1,14 @@
+target/
+*.db
+*.db-shm
+*.db-wal
+logs/
+backups/
+config.properties
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.zip
+
+backups/

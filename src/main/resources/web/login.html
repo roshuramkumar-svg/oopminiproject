@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in - Lumen</title>
+  <link rel="stylesheet" href="/assets/lumen.css">
+  <script defer src="/assets/auth-pages.js"></script>
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <a class="wordmark" href="/">lumen<span>.</span></a>
+    <section class="auth-card card">
+      <p class="eyebrow">Welcome back</p>
+      <h1>Make room for today.</h1>
+      <p class="muted">Sign in to return to your private planner.</p>
+      <form id="login-form" class="auth-form">
+        <label for="login-email">Email</label>
+        <input id="login-email" name="email" type="email" autocomplete="email" required>
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+        <button class="button" type="submit">Sign in</button>
+        <p id="auth-error" class="form-message" role="alert" aria-live="polite"></p>
+      </form>
+        <p class="auth-forgot"><a href="/forgot-password.html">Forgot your password?</a></p>
+      <p class="auth-switch">New to Lumen? <a href="/signup.html">Create an account</a></p>
+    </section>
+    <a class="auth-back" href="/">Back to Lumen</a>
+  </main>
+</body>
+</html>

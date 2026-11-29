@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your badges - Lumen</title>
+  <link rel="stylesheet" href="/assets/lumen.css">
+  <script defer src="/assets/gamification.js"></script>
+</head>
+<body class="dashboard">
+  <aside class="sidebar">
+    <a class="wordmark" href="/">lumen<span>.</span></a>
+    <p class="side-label">YOUR SPACE</p>
+    <nav class="side-nav" aria-label="Planner navigation">
+      <a href="/app.html">T <span>Today</span></a>
+      <a href="/app.html#tasks">D <span>Tasks</span></a>
+      <a href="/boosters.html">B <span>Boosters</span></a>
+      <a class="active" href="/badges.html" aria-current="page">A <span>Badges</span></a>
+    </nav>
+    <div class="sidebar-bottom">
+      <span class="account-name" data-account-name></span>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode">D <span>Appearance</span></button>
+      <a href="/logout.html">↪ <span>Sign out</span></a>
+    </div>
+  </aside>
+  <main class="dash-main gamification-main">
+    <header class="dash-header">
+      <div>
+        <p class="eyebrow">A record of showing up</p>
+        <h1>Your badges.</h1>
+        <p class="muted">Earned through your own planner activity, at your own pace.</p>
+      </div>
+      <a class="text-action" href="/app.html">Back to planner</a>
+    </header>
+    <section class="badge-summary card">
+      <span class="badge-total" id="badge-total">0</span>
+      <div><h2>Little things add up.</h2><p id="badge-summary-text" class="muted">Your badges are personal milestones, not a leaderboard.</p></div>
+    </section>
+    <section id="badge-grid" class="badge-grid" aria-label="Your badges" aria-live="polite"></section>
+  </main>
+</body>
+</html>
